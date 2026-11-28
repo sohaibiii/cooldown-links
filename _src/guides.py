@@ -631,4 +631,204 @@ GUIDES = [
 <p>It never tells you off. If you still want the thing tomorrow, the shop opens.</p>
 """,
     },
+    {
+        "slug": "how-to-remove-credit-card-from-amazon",
+        "ct": "remove-card",
+        "topic": "Blocking shops",
+        "minutes": 6,
+        "updated": "28 November 2026",
+        "updated_iso": "2026-11-28",
+        "title": "How to remove a credit card from Amazon (and Safari, Temu and the rest)",
+        "seo_title": "How to Remove a Credit Card from Amazon (App and Website)",
+        "description": "Remove a saved card from Amazon in the app and on the website, then from Safari "
+                       "AutoFill, Chrome and other shop apps, so buying stops being one tap.",
+        "blurb": "Take your card out of Amazon, Safari and the other shops, so every order needs the card in your hand.",
+        "standfirst": "A saved card is the reason buying takes one tap. Take it out and every order needs the card "
+                      "in your hand and sixteen digits typed in. That small job is often enough to change your mind. "
+                      "Here is how to do it on Amazon, then in the other places your card hides on an iPhone.",
+        "box_title": "Slow down the start, not only the checkout",
+        "box_text": "On Ice puts a pause in front of the shops you choose. Note what you wanted, wait a night, "
+                    "decide tomorrow. One app and one website are free.",
+        "body": """
+<h2>Remove a card in the Amazon app</h2>
+<ol>
+  <li>Open the Amazon app and tap the person icon in the bar at the bottom.</li>
+  <li>Tap <kbd>Your Account</kbd>, then <kbd>Your Payments</kbd>.</li>
+  <li>Tap the card, then <kbd>Edit</kbd>.</li>
+  <li>Tap <kbd>Remove from wallet</kbd> and confirm with <kbd>Remove</kbd>.</li>
+</ol>
+<p>Do this for every card in the list, not only the default one. If any card is left, Buy Now and the checkout will simply use it.</p>
+
+<h2>Remove a card on amazon.com</h2>
+<ol>
+  <li>Sign in on amazon.com, open <kbd>Account &amp; Lists</kbd> and choose <kbd>Your Account</kbd>.</li>
+  <li>Click <kbd>Your Payments</kbd>.</li>
+  <li>Click the card, then <kbd>Edit</kbd>, then <kbd>Remove from wallet</kbd>, and confirm.</li>
+</ol>
+<p>The card is gone from your account everywhere, so you only need to do this once, in the app or on the website. Amazon's menus change from time to time and differ a little between countries. If a name doesn't match, the payment section is always inside your account.</p>
+
+<h2>Before you remove it: Prime, subscriptions and open orders</h2>
+<p>If the card pays for Prime, Subscribe &amp; Save, another subscription or an order that hasn't shipped yet, those need a payment method too, and Amazon asks you to update them separately. Look at <kbd>Memberships &amp; Subscriptions</kbd> in your account first and decide what should pay for each. Otherwise the next renewal or delivery can fail.</p>
+<p>A gift card balance on your account is spent before your card at checkout, so it works much like a saved card. That is fine if you use it for things you planned.</p>
+
+<h2>Remove saved cards from Safari</h2>
+<p>Safari can fill in your card number on any shop's checkout page, which quietly undoes the work above on every website.</p>
+<ol>
+  <li>Open <kbd>Settings</kbd> and find <kbd>Safari</kbd>. On newer versions of iOS it sits under <kbd>Apps</kbd>.</li>
+  <li>Tap <kbd>AutoFill</kbd>, then <kbd>Saved Credit Cards</kbd>. You may be asked for Face ID or your passcode.</li>
+  <li>Tap <kbd>Edit</kbd>, select the cards, and tap <kbd>Delete</kbd>.</li>
+</ol>
+<p>On the <kbd>AutoFill</kbd> screen you can also switch off <kbd>Credit Cards</kbd>, so Safari stops offering to fill in and save cards at all.</p>
+<p>If you use Chrome on your iPhone, it keeps its own list. In Chrome, open the menu, tap <kbd>Settings</kbd>, then <kbd>Payment Methods</kbd>.</p>
+
+<h2>Temu, Shein and the other shop apps</h2>
+<p>Every shop that saved your card keeps it in your account there. The name changes from shop to shop, so look in the account or profile tab for <kbd>Payment methods</kbd>, <kbd>Wallet</kbd> or <kbd>Your payments</kbd>, open the card and remove it. Start with the two or three shops you use most. That covers most of the spending for most people.</p>
+<p>Then check the quick pay buttons, such as PayPal and Shop Pay. They keep your card inside their own account, so a shop can still offer one tap checkout after you removed the card from the shop. You manage those in the PayPal or Shop app, or on their websites.</p>
+
+<h2>What about Apple Pay?</h2>
+<p>Apple Pay cards live in the Wallet app and work in every app that accepts Apple Pay. There is no switch to turn it off for one shop. Removing a card from Wallet removes it everywhere, including the tills where you pay with your phone, which is why most people keep it. If Apple Pay is how your late orders happen, blocking the shop itself does more: see <a href="{BASE}/guides/how-to-block-shopping-websites-on-iphone/">how to block shopping websites on iPhone</a>.</p>
+
+<h2>Does removing your card actually help?</h2>
+<p>It doesn't stop you buying. It turns buying into a small chore: find the card, type the number, the expiry date and the code. Most impulse buys depend on being instant, and two minutes of admin is often enough for the want to pass. A planned purchase costs you almost nothing extra, because you already meant to make it.</p>
+<p>The weak spot is that saved cards creep back. Many checkouts ask "save this card for next time?" with the box already ticked. Untick it each time, and look at your payment lists again in a month.</p>
+<p>It works best as one of a few small changes, like switching off shop notifications and waiting a night before unplanned buys. There are eight of them in <a href="{BASE}/guides/how-to-stop-impulse-buying/">how to stop impulse buying online</a>.</p>
+
+<h2>Where On Ice comes in</h2>
+<p>We make On Ice, so take this as our side of it. Removing your card slows down the last step, the checkout. On Ice slows down the first one: opening the shop.</p>
+<p>You choose your shopping apps and websites. Opening one shows a shield first. Tap <kbd>Note it</kbd>, type what you wanted and a rough price, and it waits on your list for 24 hours. A day later the app asks once whether you still want it.</p>
+{PHONE[note-it|On Ice's capture screen: What caught your eye? A name, a rough price, and how you are feeling.|Fifteen seconds: a name, a rough price, and how you feel.]}
+<p>It is a pause, not a wall. If you need the shop now, <kbd>I need to shop now</kbd> opens it for 1, 5 or 15 minutes. Together the two work well: the shield catches the want, and the missing card catches the rush at checkout.</p>
+""",
+    },
+    {
+        "slug": "online-shopping-addiction",
+        "ct": "shopping-addiction",
+        "topic": "Habits",
+        "minutes": 6,
+        "updated": "28 November 2026",
+        "updated_iso": "2026-11-28",
+        "title": "Online shopping addiction: signs, causes and what helps",
+        "seo_title": "Online Shopping Addiction: Signs and How to Stop",
+        "description": "When online shopping goes from habit to problem: honest signs, why it is so easy to "
+                       "overdo online, practical steps that help, and when to get support.",
+        "blurb": "Honest signs to look for, why online shopping is so easy to overdo, and what helps.",
+        "standfirst": "Plenty of people ask this after a month of more parcels than they planned. For some it is a "
+                      "habit that a few changes will fix. For others it is something harder, which deserves real "
+                      "help. This page helps you tell which, and what to do about either.",
+        "box_title": "Put the pause back",
+        "box_text": "On Ice shields the shops you choose and asks what you wanted and how you feel. The thing waits "
+                    "24 hours before you decide. Free to start.",
+        "body": """
+<h2>Habit or addiction?</h2>
+<p>"Shopping addiction" is how most people say it. Doctors and researchers usually call the serious version compulsive buying. Whatever the name, the line is not how much you spend. It is whether you are still the one deciding.</p>
+<p>A habit means buying more than you would like, mostly at certain times, and being able to cut back when you decide to. The serious version is shopping that carries on despite real harm: debt, secrecy, arguments, and attempts to stop that don't hold. No article can tell you which you have, but the questions below are a good place to start.</p>
+
+<h2>Signs worth taking seriously</h2>
+<ul>
+  <li>You often spend more than you planned, and the gap is growing.</li>
+  <li>You hide parcels, receipts or statements from the people you live with.</li>
+  <li>You shop to change how you feel, and the good feeling is gone before the parcel arrives.</li>
+  <li>Things you bought are still in their packaging, or returns never got sent.</li>
+  <li>You pay for shopping with credit you can't clear each month, or with buy now, pay later plans you have lost track of.</li>
+  <li>You have tried to cut back more than once, and it hasn't stuck.</li>
+  <li>You feel restless or irritable when you can't shop.</li>
+</ul>
+<p>One or two of these is very common and usually means a habit worth changing. Several at once, especially the ones about hiding, debt and failed attempts, is a good reason to talk to someone. There is more on that at the end of this page.</p>
+
+<h2>Why online shopping is so easy to overdo</h2>
+<p>A real shop closes, is a journey away, and makes you carry what you buy. Online shopping removes all of that. It is open at 2 a.m., it is in your pocket, your card is saved, and the shop keeps inviting you back with notifications, emails and "you may also like". Sales add timers and "only 3 left".</p>
+<p>None of that makes it someone else's problem. It does mean willpower is the wrong tool. The changes that work change the setup, not your character.</p>
+
+<h2>What helps</h2>
+<h3>1. Make buying slower</h3>
+<p>Remove your saved cards from the shops and from Safari, switch off shop notifications, and unsubscribe from sale emails. Each takes a few minutes and puts back some of the friction a real shop has. The steps are in <a href="{BASE}/guides/how-to-remove-credit-card-from-amazon/">how to remove a credit card from Amazon</a>.</p>
+<h3>2. Put a night between wanting and buying</h3>
+<p>When something catches your eye, write it down with its price and decide tomorrow. Wants are strongest in the first few minutes, and many are gone by morning. That is <a href="{BASE}/guides/24-hour-rule-for-shopping/">the 24 hour rule</a>.</p>
+<h3>3. Find your hour and your feeling</h3>
+<p>For two weeks, each time you buy something unplanned, note the time and one word for how you felt. Most people find a narrow pattern, such as late at night or after a hard day. Then you can fix that one thing: see <a href="{BASE}/guides/how-to-stop-late-night-online-shopping/">late night shopping</a> and <a href="{BASE}/guides/how-to-stop-emotional-spending/">emotional spending</a>.</p>
+<h3>4. Look at the numbers once</h3>
+<p>Add up last month's shopping from your bank and card statements, including any buy now, pay later plans. Do it once, at a calm moment, without judging yourself. One honest total does more than a vague feeling that you spend too much. While you are there, cancel shop memberships you don't use.</p>
+<h3>5. Tell one person</h3>
+<p>Secrecy keeps this going. Telling a partner, a friend or someone in your family what you are trying to change makes the next hidden parcel harder. They don't need to police you. They only need to know.</p>
+<h3>6. Block the shops that do the damage</h3>
+<p>If one or two shops account for most of it, block or limit just those: <a href="{BASE}/guides/how-to-block-amazon-on-iphone/">Amazon</a>, <a href="{BASE}/guides/how-to-block-temu-on-iphone/">Temu</a>, or any <a href="{BASE}/guides/how-to-block-shopping-websites-on-iphone/">shopping website</a>.</p>
+
+<h2>When to get help</h2>
+<p>If shopping is causing debt you can't manage, hurting your relationships, or is how you cope with feelings that don't lift, please talk to someone qualified, such as your doctor, a counsellor or a therapist. Compulsive buying is something professionals know about, and talking therapy can help.</p>
+<p>For debt, a free, non-profit debt advice service in your country can help you make a plan with the people you owe. Look for a free service rather than one that charges fees.</p>
+<p>If you ever feel you can't cope, or think about harming yourself, contact your local emergency number or a crisis line straight away.</p>
+
+<h2>Where On Ice fits, and where it doesn't</h2>
+<p>We make On Ice, an iPhone app, so read this as our view. On Ice is not treatment. It can't fix debt or the feelings behind compulsive buying, and it is not a substitute for the help above.</p>
+<p>What it does is put the pause back. You choose the shops that matter, as apps and websites. Opening one shows a shield first. Tap <kbd>Note it</kbd> and you give the thing a name, a rough price and a word for how you feel. It waits 24 hours, then the app asks once whether you still want it.</p>
+{PHONE[still-want-it|On Ice's decision screen: Still want the linen shirt? Don't want it anymore, or Still want it. Either answer is a good one.|A day later, one question. Either answer is a good one.]}
+<p>For the hours you know are risky, a timed block closes your chosen shops for 30 minutes or until a time you set. With Premium, daily limits and strict mode make the rules firmer, and you can see your shopping patterns over time. Use it alongside the steps above, not instead of them.</p>
+""",
+    },
+    {
+        "slug": "what-is-impulse-buying",
+        "ct": "what-is-impulse-buying",
+        "topic": "Habits",
+        "minutes": 5,
+        "updated": "28 November 2026",
+        "updated_iso": "2026-11-28",
+        "title": "What is impulse buying? Meaning, examples and why we do it",
+        "seo_title": "What Is Impulse Buying? Meaning, Examples and Causes",
+        "description": "Impulse buying means buying something you hadn't planned to, decided on the spot. "
+                       "What counts, everyday examples, why it happens, and when it matters.",
+        "blurb": "A plain definition, examples you will recognise, and how shops make it happen.",
+        "standfirst": "Impulse buying is buying something you hadn't planned to, decided in the moment and usually "
+                      "in seconds. Everyone does it. It only becomes a problem when it happens often enough to matter.",
+        "box_title": "Add the pause impulse buying hates",
+        "box_text": "On Ice shields the shops you choose, takes a quick note of what you wanted, and asks again "
+                    "tomorrow. Free for one app and one website.",
+        "body": """
+<h2>A simple definition</h2>
+<p>An impulse buy has three parts. You didn't plan it before you saw the thing. You decided quickly, in the shop or on the page. And the decision came more from a feeling, such as excitement, boredom or fear of missing out, than from a need you had already thought about.</p>
+<p>A planned purchase is the opposite: you knew you needed it, perhaps compared a few, and then bought it. Plenty of purchases sit in between, like the shampoo you were going to need next week anyway.</p>
+
+<h2>Examples you will recognise</h2>
+<ul>
+  <li><strong>At the till.</strong> Sweets, batteries and magazines next to the checkout, placed where you wait.</li>
+  <li><strong>The add on.</strong> "Frequently bought together", or the extra item that gets you over the free delivery line.</li>
+  <li><strong>The flash sale.</strong> A countdown timer or "only 2 left" on something you hadn't looked at before.</li>
+  <li><strong>The video.</strong> A product in a social post, with a shop link one tap away.</li>
+  <li><strong>The late scroll.</strong> Browsing in bed with a saved card and nobody to ask.</li>
+  <li><strong>The treat.</strong> Something small after a bad day, chosen to feel better.</li>
+</ul>
+
+<h2>Why impulse buying happens</h2>
+<p>Partly it is us, and partly it is how shops are built.</p>
+<p><strong>Our side.</strong> A want is strongest in the first moments after you see something, and it fades quickly. Tiredness, stress, boredom and celebrating all make the quick choice easier. So does money that has just arrived, like payday.</p>
+<p><strong>The shop's side.</strong> Nearly everything about online shopping is designed to shorten the gap between "I want that" and "bought": saved cards, one tap checkout, buy now pay later, notifications, emails, timers, "low stock" labels, recommendations and free delivery thresholds.</p>
+<p>Put the two together and you get the key fact about impulse buying: it depends on speed. Anything that adds a pause works against it.</p>
+
+<h2>Is impulse buying bad?</h2>
+<p>Not always. Unplanned flowers or a book you happen across can be one of the nicer parts of a week. It becomes a problem when:</p>
+<ul>
+  <li>it happens often enough to stretch your budget or stop you saving;</li>
+  <li>you often regret it, or the things go unused;</li>
+  <li>it is paid for with credit or buy now, pay later you can't easily clear;</li>
+  <li>it has become your main way of dealing with a mood.</li>
+</ul>
+<p>If several of those sound familiar, read <a href="{BASE}/guides/online-shopping-addiction/">online shopping addiction: signs and what helps</a>.</p>
+
+<h2>A quick test before you buy</h2>
+<p>Three questions catch most impulse buys:</p>
+<ol>
+  <li>Was I looking for this before I saw it?</li>
+  <li>Would I buy it at this price with no sale and no timer?</li>
+  <li>Will I still want it tomorrow morning?</li>
+</ol>
+<p>If the honest answer to the last one is "I'm not sure", write it down and wait a night. That is <a href="{BASE}/guides/24-hour-rule-for-shopping/">the 24 hour rule</a>, and it is the most useful single habit for impulse buying.</p>
+
+<h2>How to stop impulse buying</h2>
+<p>The short version: slow down the moment between seeing and buying. Remove your saved cards, switch off shop notifications, shop from a list, and wait a night. We go through eight ways, from two minute fixes to a full system, in <a href="{BASE}/guides/how-to-stop-impulse-buying/">how to stop impulse buying online</a>.</p>
+
+<h2>Where On Ice fits</h2>
+<p>We make On Ice, so here is our part in it. It adds the pause that impulse buying depends on not having. You choose your shopping apps and websites, and opening one shows a shield first. Tap <kbd>Note it</kbd>, type what you wanted and a rough price, and it waits on your list for 24 hours. Or tap <kbd>Never mind</kbd> and close the shop.</p>
+{PHONE[on-ice-countdown|On Ice's countdown ring: 23:59:52 until you decide. It's on your list: a linen shirt.|The thing waits on your list. Tomorrow you decide, not the timer on the shop's page.]}
+<p>If you need the shop right now, <kbd>I need to shop now</kbd> opens it for 1, 5 or 15 minutes. A pause, not a wall.</p>
+""",
+    },
 ]
