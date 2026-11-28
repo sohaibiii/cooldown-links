@@ -146,6 +146,10 @@ def layout(key, path, title, description, body, *, ct, dark_top=False, jsonld=()
     <li><a href="{BASE}/guides/how-to-block-amazon-on-iphone/">Block Amazon on iPhone</a></li>
     <li><a href="{BASE}/guides/24-hour-rule-for-shopping/">The 24 hour rule</a></li>
   </ul></div>
+  <div><p class="fh">Our other apps</p><ul>
+    <li><a href="https://getpausely.app/">Pausely</a>: stop doomscrolling</li>
+    <li><a href="https://www.joinclary.com/">Clary</a>: period and pregnancy tracker</li>
+  </ul></div>
   <div><p class="fh">Help and legal</p><ul>
     <li><a href="{BASE}/support/">Support</a></li>
     <li><a href="{BASE}/privacy/">Privacy Policy</a></li>
@@ -162,6 +166,10 @@ def layout(key, path, title, description, body, *, ct, dark_top=False, jsonld=()
   </div>
   <div><p class="fh">{t("The app")}</p><ul>
     <li><a href="{E(store_url(ct + "-footer"))}">{t("Download on the App Store")}</a></li>
+  </ul></div>
+  <div><p class="fh">{t("Our other apps")}</p><ul>
+    <li><a href="https://getpausely.app/">Pausely</a>: {t("stop doomscrolling")}</li>
+    <li><a href="https://www.joinclary.com/">Clary</a>: {t("period and pregnancy tracker")}</li>
   </ul></div>
   <div><p class="fh">{t("Help and legal")}</p><ul>
     <li><a href="{BASE}{prefix}/">{W["nav.support"]}</a></li>
