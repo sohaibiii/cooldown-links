@@ -640,3 +640,20 @@ FAQ = {
          "同期されることはありません。"),
     ],
 }
+
+# Footer: links to the company's other apps (28 Nov 2026).
+T["de"].update({
+    "Our other apps": "Unsere anderen Apps",
+    "stop doomscrolling": "weniger endlos scrollen",
+    "period and pregnancy tracker": "Zyklus und Schwangerschaft im Blick",
+})
+T["es"].update({
+    "Our other apps": "Nuestras otras apps",
+    "stop doomscrolling": "deja el scroll sin fin",
+    "period and pregnancy tracker": "seguimiento de periodo y embarazo",
+})
+T["ja"].update({
+    "Our other apps": "ほかのアプリ",
+    "stop doomscrolling": "だらだらスクロールを減らす",
+    "period and pregnancy tracker": "生理と妊娠の記録",
+})

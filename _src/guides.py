@@ -552,6 +552,7 @@ GUIDES = [
 <h2>Move the phone, not only the apps</h2>
 <p>The simplest fix on this page costs nothing. Charge the phone somewhere you can't reach from bed: across the room, or outside the bedroom. If the phone is your alarm, a basic alarm clock replaces it. Put a book where the phone used to be.</p>
 <p>You can still get up and fetch it. Almost nobody does, for a pair of trainers.</p>
+<p>If it is feeds rather than shops that keep you up, the same Downtime steps work for social apps. We also make Pausely, and its guide covers <a href="https://getpausely.app/guides/block-apps-at-night-on-iphone/">how to block apps at night on iPhone</a>.</p>
 
 <h2>Let the want wait until morning</h2>
 <p>If something does catch your eye late, don't argue with it. Write it down: the item and the price. Then close the tab. Don't leave it in the basket, because the shop will email you about it before breakfast.</p>
